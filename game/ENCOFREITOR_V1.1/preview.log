@@ -1,0 +1,12 @@
+PASS: Arcade selection and boot
+PASS: crane hits, double hit, streak, escape, timer, record, render
+PASS: stack variant 1 6 rows
+PASS: stack variant 2 6 rows
+PASS: stack variant 3 4 rows
+PASS: stack variant 4 10 rows
+PASS: stack variant 5 8 rows
+PASS: clipping and miss
+PASS: interlude after phase 4; returns to phase 5 with points and extra life
+PASS: remaining four campaign bonuses, failure preserves lives and points
+PASS: FIRE edge and eight-step drop
+PASS: real minigame loop, rendering and live timer

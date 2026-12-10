@@ -1,0 +1,27 @@
+PASS: all 603 decoded terrain states
+PASS: 24 unique completed structures
+PASS 01 CIMIENTOS: 2 modules, 1 tiers, 0 jumps, 3 ladder steps, 0 lift trips, 405 updates
+PASS 02 PILAR UNICO: 3 modules, 3 tiers, 0 jumps, 9 ladder steps, 0 lift trips, 342 updates
+PASS 03 DOS CUERPOS: 4 modules, 2 tiers, 2 jumps, 12 ladder steps, 0 lift trips, 720 updates
+PASS 04 ESCALONADA: 6 modules, 3 tiers, 0 jumps, 9 ladder steps, 0 lift trips, 990 updates
+PASS 05 MEDIANERA: 4 modules, 4 tiers, 0 jumps, 12 ladder steps, 0 lift trips, 876 updates
+PASS 06 PATIO INTERIOR: 8 modules, 3 tiers, 3 jumps, 15 ladder steps, 0 lift trips, 1461 updates
+PASS 07 DUPLEX ROTO: 6 modules, 3 tiers, 1 jumps, 9 ladder steps, 0 lift trips, 1008 updates
+PASS 08 BALCONES: 7 modules, 4 tiers, 0 jumps, 18 ladder steps, 0 lift trips, 933 updates
+PASS 09 TORRE DELGADA: 5 modules, 5 tiers, 0 jumps, 15 ladder steps, 0 lift trips, 666 updates
+PASS 10 PLATAFORMA PARTIDA: 8 modules, 3 tiers, 3 jumps, 9 ladder steps, 0 lift trips, 1278 updates
+PASS 11 PUENTE DE OBRA: 9 modules, 3 tiers, 2 jumps, 33 ladder steps, 0 lift trips, 1677 updates
+PASS 12 ALMACEN ALTO: 9 modules, 4 tiers, 0 jumps, 18 ladder steps, 0 lift trips, 1548 updates
+PASS 13 MONTACARGAS: 5 modules, 4 tiers, 0 jumps, 15 ladder steps, 1 lift trips, 957 updates
+PASS 14 ASCENSOR Y SALTO: 8 modules, 4 tiers, 5 jumps, 15 ladder steps, 1 lift trips, 1626 updates
+PASS 15 LLAMAS BAJAS: 5 modules, 1 tiers, 0 jumps, 3 ladder steps, 0 lift trips, 996 updates
+PASS 16 DOBLE NUCLEO: 9 modules, 4 tiers, 1 jumps, 15 ladder steps, 1 lift trips, 1290 updates
+PASS 17 TORRES GEMELAS: 10 modules, 5 tiers, 6 jumps, 18 ladder steps, 1 lift trips, 1710 updates
+PASS 18 VOLADIZOS: 10 modules, 4 tiers, 0 jumps, 9 ladder steps, 1 lift trips, 1893 updates
+PASS 19 ZIGZAG: 9 modules, 5 tiers, 0 jumps, 18 ladder steps, 1 lift trips, 2043 updates
+PASS 20 HUECO MORTAL: 13 modules, 5 tiers, 9 jumps, 18 ladder steps, 1 lift trips, 2760 updates
+PASS 21 RASCACIELOS: 9 modules, 5 tiers, 0 jumps, 12 ladder steps, 5 lift trips, 3108 updates
+PASS 22 TRIPLE BLOQUE: 14 modules, 4 tiers, 7 jumps, 21 ladder steps, 1 lift trips, 2670 updates
+PASS 23 LABERINTO: 16 modules, 5 tiers, 0 jumps, 30 ladder steps, 1 lift trips, 2694 updates
+PASS 24 TORRE IMPOSIBLE: 14 modules, 5 tiers, 0 jumps, 12 ladder steps, 9 lift trips, 5388 updates
+PASS: all 24 construction routes through compiled Z80 routines (hazards and timer omitted)

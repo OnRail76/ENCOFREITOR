@@ -1,0 +1,9 @@
+PASS: final mode 0 native final screen, score 13345, reveal, beeper, return to title
+PASS: final mode 1 native final screen, score 13345, reveal, beeper, return to title
+PASS: ordinary screen 22 241 win_wait
+PASS: ordinary screen 23 242 game_over
+PASS: director preview explicitly labelled
+PASS: result mode 1 score 1000 record and rank
+PASS: result mode 1 score 5000 record and rank
+PASS: result mode 1 score 12000 record and rank
+PASS: result mode 2 score 4500 record and rank

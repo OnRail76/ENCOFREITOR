@@ -1,0 +1,3 @@
+PASS: far-edge spawning at all 28 player columns; >=128px clearance
+PASS: full crossing both directions, no bounce, 40-update respawn interval
+PASS: ground collision on both sides, jump clearance, material return, safe respawn

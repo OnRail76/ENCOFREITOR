@@ -1,0 +1,31 @@
+=== test_font ===
+PASS: native ASCII bank (64 distinct glyphs), TAP, title SCR, menu logo, selection redraw, Arcade transition
+=== test_modes ===
+PASS: Arcade selection and boot
+PASS: crane hits, double hit, streak, escape, timer, record, render
+PASS: stack variant 1 6 rows
+PASS: stack variant 2 6 rows
+PASS: stack variant 3 4 rows
+PASS: stack variant 4 10 rows
+PASS: stack variant 5 8 rows
+PASS: clipping and miss
+PASS: interlude after phase 4; returns to phase 5 with points and extra life
+PASS: remaining four campaign bonuses, failure preserves lives and points
+PASS: FIRE edge and eight-step drop
+=== test_spark ===
+PASS: far-edge spawning at all 28 player columns; >=128px clearance
+PASS: full crossing both directions, no bounce, 40-update respawn interval
+PASS: ground collision on both sides, jump clearance, material return, safe respawn
+=== test_death ===
+PASS: director M toggle and selected level in collection mode
+PASS: visible death, 36 HALTs, audio/border, red HUD, respawn, persistent materials, locked exit, next phase, enemy damage, god and game over
+=== test_endings ===
+PASS: final mode 0 native final screen, score 13345, reveal, beeper, return to title
+PASS: final mode 1 native final screen, score 13345, reveal, beeper, return to title
+PASS: ordinary screen 22 241 win_wait
+PASS: ordinary screen 23 242 game_over
+PASS: director preview explicitly labelled
+PASS: result mode 1 score 1000 record and rank
+PASS: result mode 1 score 5000 record and rank
+PASS: result mode 1 score 12000 record and rank
+PASS: result mode 2 score 4500 record and rank

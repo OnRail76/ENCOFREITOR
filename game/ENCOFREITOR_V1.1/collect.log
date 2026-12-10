@@ -1,0 +1,26 @@
+PASS: fourth mode menu and completed terrain
+PASS 01: 6 materials, 0 jumps, 0 lift trips, 163 updates
+PASS 02: 6 materials, 0 jumps, 0 lift trips, 316 updates
+PASS 03: 7 materials, 1 jumps, 0 lift trips, 232 updates
+PASS 04: 7 materials, 0 jumps, 0 lift trips, 166 updates
+PASS 05: 8 materials, 0 jumps, 0 lift trips, 406 updates
+PASS 06: 8 materials, 2 jumps, 0 lift trips, 310 updates
+PASS 07: 9 materials, 1 jumps, 0 lift trips, 301 updates
+PASS 08: 9 materials, 0 jumps, 0 lift trips, 379 updates
+PASS 09: 10 materials, 0 jumps, 0 lift trips, 214 updates
+PASS 10: 10 materials, 2 jumps, 0 lift trips, 430 updates
+PASS 11: 11 materials, 1 jumps, 0 lift trips, 352 updates
+PASS 12: 11 materials, 0 jumps, 0 lift trips, 259 updates
+PASS 13: 12 materials, 0 jumps, 3 lift trips, 1069 updates
+PASS 14: 12 materials, 3 jumps, 3 lift trips, 958 updates
+PASS 15: 13 materials, 0 jumps, 0 lift trips, 235 updates
+PASS 16: 13 materials, 2 jumps, 1 lift trips, 613 updates
+PASS 17: 14 materials, 2 jumps, 3 lift trips, 1219 updates
+PASS 18: 14 materials, 0 jumps, 3 lift trips, 1039 updates
+PASS 19: 15 materials, 0 jumps, 3 lift trips, 1123 updates
+PASS 20: 15 materials, 5 jumps, 1 lift trips, 883 updates
+PASS 21: 16 materials, 0 jumps, 3 lift trips, 1243 updates
+PASS 22: 16 materials, 4 jumps, 3 lift trips, 1066 updates
+PASS 23: 16 materials, 0 jumps, 1 lift trips, 787 updates
+PASS 24: 16 materials, 0 jumps, 3 lift trips, 1243 updates
+PASS: all collection routes through compiled Z80 (clock and hazards omitted)

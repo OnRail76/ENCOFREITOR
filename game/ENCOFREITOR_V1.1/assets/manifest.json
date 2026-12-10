@@ -1,0 +1,1226 @@
+[
+  {
+    "platform": "common",
+    "id": "player_idle",
+    "x": 0,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "common",
+    "id": "player_walk1",
+    "x": 16,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "common",
+    "id": "player_walk2",
+    "x": 32,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "common",
+    "id": "player_climb",
+    "x": 48,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "common",
+    "id": "player_carry",
+    "x": 64,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "common",
+    "id": "player_jump",
+    "x": 80,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "common",
+    "id": "foreman",
+    "x": 96,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "common",
+    "id": "labourer",
+    "x": 112,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "common",
+    "id": "foreman_walk",
+    "x": 0,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "common",
+    "id": "labourer_walk",
+    "x": 16,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "common",
+    "id": "gull_1",
+    "x": 32,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "common",
+    "id": "gull_2",
+    "x": 48,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "common",
+    "id": "helmet",
+    "x": 64,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "common",
+    "id": "brick",
+    "x": 80,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "common",
+    "id": "hammer",
+    "x": 96,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "common",
+    "id": "bucket",
+    "x": 112,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "common",
+    "id": "hook",
+    "x": 0,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "common",
+    "id": "warning",
+    "x": 16,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "common",
+    "id": "panel",
+    "x": 32,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "common",
+    "id": "pillar",
+    "x": 48,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "common",
+    "id": "rebar",
+    "x": 64,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "common",
+    "id": "slab",
+    "x": 80,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "common",
+    "id": "beam",
+    "x": 96,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "common",
+    "id": "ladder",
+    "x": 112,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "common",
+    "id": "crane_mast",
+    "x": 0,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "common",
+    "id": "crane_jib",
+    "x": 16,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "common",
+    "id": "trolley",
+    "x": 32,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "common",
+    "id": "scaffold",
+    "x": 48,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "common",
+    "id": "lift",
+    "x": 64,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "common",
+    "id": "brickwall",
+    "x": 80,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "common",
+    "id": "ground",
+    "x": 96,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "common",
+    "id": "target",
+    "x": 112,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "common",
+    "id": "stack_block",
+    "x": 0,
+    "y": 64,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "common",
+    "id": "spark",
+    "x": 16,
+    "y": 64,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "zx",
+    "id": "player_idle",
+    "x": 0,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "zx",
+    "id": "player_walk1",
+    "x": 16,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "zx",
+    "id": "player_walk2",
+    "x": 32,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "zx",
+    "id": "player_climb",
+    "x": 48,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "zx",
+    "id": "player_carry",
+    "x": 64,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "zx",
+    "id": "player_jump",
+    "x": 80,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "zx",
+    "id": "foreman",
+    "x": 96,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "zx",
+    "id": "labourer",
+    "x": 112,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "zx",
+    "id": "foreman_walk",
+    "x": 0,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "zx",
+    "id": "labourer_walk",
+    "x": 16,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "zx",
+    "id": "gull_1",
+    "x": 32,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "zx",
+    "id": "gull_2",
+    "x": 48,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "zx",
+    "id": "helmet",
+    "x": 64,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "zx",
+    "id": "brick",
+    "x": 80,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "zx",
+    "id": "hammer",
+    "x": 96,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "zx",
+    "id": "bucket",
+    "x": 112,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "zx",
+    "id": "hook",
+    "x": 0,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "zx",
+    "id": "warning",
+    "x": 16,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "zx",
+    "id": "panel",
+    "x": 32,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "zx",
+    "id": "pillar",
+    "x": 48,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "zx",
+    "id": "rebar",
+    "x": 64,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "zx",
+    "id": "slab",
+    "x": 80,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "zx",
+    "id": "beam",
+    "x": 96,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "zx",
+    "id": "ladder",
+    "x": 112,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "zx",
+    "id": "crane_mast",
+    "x": 0,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "zx",
+    "id": "crane_jib",
+    "x": 16,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "zx",
+    "id": "trolley",
+    "x": 32,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "zx",
+    "id": "scaffold",
+    "x": 48,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "zx",
+    "id": "lift",
+    "x": 64,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "zx",
+    "id": "brickwall",
+    "x": 80,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "zx",
+    "id": "ground",
+    "x": 96,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "zx",
+    "id": "target",
+    "x": 112,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "zx",
+    "id": "stack_block",
+    "x": 0,
+    "y": 64,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "zx",
+    "id": "spark",
+    "x": 16,
+    "y": 64,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "atari",
+    "id": "player_idle",
+    "x": 0,
+    "y": 0,
+    "w": 10,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "atari",
+    "id": "player_walk1",
+    "x": 10,
+    "y": 0,
+    "w": 10,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "atari",
+    "id": "player_walk2",
+    "x": 20,
+    "y": 0,
+    "w": 10,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "atari",
+    "id": "player_climb",
+    "x": 30,
+    "y": 0,
+    "w": 10,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "atari",
+    "id": "player_carry",
+    "x": 40,
+    "y": 0,
+    "w": 10,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "atari",
+    "id": "player_jump",
+    "x": 50,
+    "y": 0,
+    "w": 10,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "atari",
+    "id": "foreman",
+    "x": 60,
+    "y": 0,
+    "w": 10,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "atari",
+    "id": "labourer",
+    "x": 70,
+    "y": 0,
+    "w": 10,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "atari",
+    "id": "foreman_walk",
+    "x": 0,
+    "y": 16,
+    "w": 10,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "atari",
+    "id": "labourer_walk",
+    "x": 10,
+    "y": 16,
+    "w": 10,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "atari",
+    "id": "gull_1",
+    "x": 20,
+    "y": 16,
+    "w": 10,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "atari",
+    "id": "gull_2",
+    "x": 30,
+    "y": 16,
+    "w": 10,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "atari",
+    "id": "helmet",
+    "x": 40,
+    "y": 16,
+    "w": 10,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "atari",
+    "id": "brick",
+    "x": 50,
+    "y": 16,
+    "w": 10,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "atari",
+    "id": "hammer",
+    "x": 60,
+    "y": 16,
+    "w": 10,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "atari",
+    "id": "bucket",
+    "x": 70,
+    "y": 16,
+    "w": 10,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "atari",
+    "id": "hook",
+    "x": 0,
+    "y": 32,
+    "w": 10,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "atari",
+    "id": "warning",
+    "x": 10,
+    "y": 32,
+    "w": 10,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "atari",
+    "id": "panel",
+    "x": 20,
+    "y": 32,
+    "w": 10,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "atari",
+    "id": "pillar",
+    "x": 30,
+    "y": 32,
+    "w": 10,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "atari",
+    "id": "rebar",
+    "x": 40,
+    "y": 32,
+    "w": 10,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "atari",
+    "id": "slab",
+    "x": 50,
+    "y": 32,
+    "w": 10,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "atari",
+    "id": "beam",
+    "x": 60,
+    "y": 32,
+    "w": 10,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "atari",
+    "id": "ladder",
+    "x": 70,
+    "y": 32,
+    "w": 10,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "atari",
+    "id": "crane_mast",
+    "x": 0,
+    "y": 48,
+    "w": 10,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "atari",
+    "id": "crane_jib",
+    "x": 10,
+    "y": 48,
+    "w": 10,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "atari",
+    "id": "trolley",
+    "x": 20,
+    "y": 48,
+    "w": 10,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "atari",
+    "id": "scaffold",
+    "x": 30,
+    "y": 48,
+    "w": 10,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "atari",
+    "id": "lift",
+    "x": 40,
+    "y": 48,
+    "w": 10,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "atari",
+    "id": "brickwall",
+    "x": 50,
+    "y": 48,
+    "w": 10,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "atari",
+    "id": "ground",
+    "x": 60,
+    "y": 48,
+    "w": 10,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "atari",
+    "id": "target",
+    "x": 70,
+    "y": 48,
+    "w": 10,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "atari",
+    "id": "stack_block",
+    "x": 0,
+    "y": 64,
+    "w": 10,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "atari",
+    "id": "spark",
+    "x": 10,
+    "y": 64,
+    "w": 10,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "sms",
+    "id": "player_idle",
+    "x": 0,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "sms",
+    "id": "player_walk1",
+    "x": 16,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "sms",
+    "id": "player_walk2",
+    "x": 32,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "sms",
+    "id": "player_climb",
+    "x": 48,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "sms",
+    "id": "player_carry",
+    "x": 64,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "sms",
+    "id": "player_jump",
+    "x": 80,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "sms",
+    "id": "foreman",
+    "x": 96,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "sms",
+    "id": "labourer",
+    "x": 112,
+    "y": 0,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "sms",
+    "id": "foreman_walk",
+    "x": 0,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "sms",
+    "id": "labourer_walk",
+    "x": 16,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "sms",
+    "id": "gull_1",
+    "x": 32,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "sms",
+    "id": "gull_2",
+    "x": 48,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "sprite"
+  },
+  {
+    "platform": "sms",
+    "id": "helmet",
+    "x": 64,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "sms",
+    "id": "brick",
+    "x": 80,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "sms",
+    "id": "hammer",
+    "x": 96,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "sms",
+    "id": "bucket",
+    "x": 112,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "sms",
+    "id": "hook",
+    "x": 0,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "sms",
+    "id": "warning",
+    "x": 16,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "sms",
+    "id": "panel",
+    "x": 32,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "sms",
+    "id": "pillar",
+    "x": 48,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "sms",
+    "id": "rebar",
+    "x": 64,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "sms",
+    "id": "slab",
+    "x": 80,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "sms",
+    "id": "beam",
+    "x": 96,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "sms",
+    "id": "ladder",
+    "x": 112,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "sms",
+    "id": "crane_mast",
+    "x": 0,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "sms",
+    "id": "crane_jib",
+    "x": 16,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "sms",
+    "id": "trolley",
+    "x": 32,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "sms",
+    "id": "scaffold",
+    "x": 48,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "sms",
+    "id": "lift",
+    "x": 64,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "sms",
+    "id": "brickwall",
+    "x": 80,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "sms",
+    "id": "ground",
+    "x": 96,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "tile"
+  },
+  {
+    "platform": "sms",
+    "id": "target",
+    "x": 112,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "sms",
+    "id": "stack_block",
+    "x": 0,
+    "y": 64,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  },
+  {
+    "platform": "sms",
+    "id": "spark",
+    "x": 16,
+    "y": 64,
+    "w": 16,
+    "h": 16,
+    "kind": "object"
+  }
+]
