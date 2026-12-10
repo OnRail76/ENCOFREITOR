@@ -38,4 +38,4 @@ Para reconstruir: `cd game/ENCOFREITOR_V1.1 && python3 build.py` (Python 3 y Pil
 
 V1.1 es la edición de publicación del binario V0.15, sin cambios de jugabilidad. Se reconstruyó y su SHA-256 coincide con el TAP original. Pruebas rápidas de tipografía, menú, modos, bonus, chispas, muerte y finales superadas en el modelo Z80. Las pruebas largas de rutas se hicieron en V0.14 sin enemigos ni reloj; no equivalen a certificar partidas completas con peligros activos ni hardware real. SHA-256 del TAP: `a2728b0910f7ca8b56ea8a441de38954f0262189a8c300e94a3476472f61450b`.
 
-© 2026 Tony C. Ware. Atribuciones originales del motor en [engine/LICENSE](game/ENCOFREITOR_V1.1/engine/LICENSE). Carátula de homenaje retro aportada por el autor. No es una edición licenciada por Mastertronic.
+© 2026 Tony C. Ware. Atribuciones originales del motor en [engine/LICENSE](game/ENCOFREITOR_V1.1/engine/LICENSE). Carátula de homenaje retro aportada por el autor.
